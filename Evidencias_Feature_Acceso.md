@@ -1,7 +1,7 @@
 # Evidencias Feature Acceso a Ghost Admin
 
 ***
-#  Pruebas con Cypress
+##  Pruebas con Cypress
 
 #### Video evidencia :  [Link al video](https://web.microsoftstream.com/video/98109cc4-3f80-4619-af6a-3671cc6e15be "Evidencia funcionalidad acceso con cypres") 
 
