@@ -1,5 +1,14 @@
 # Evidencias Feature Staff
 
+***
+##  Pruebas con Cypress
+
+#### Video evidencia :  [Link al video](https://web.microsoftstream.com/video/375bf5ac-2675-4a31-88fd-f5e89910d334 "Evidencia funcionalidad staff con cypres") 
+
+***
+
+##  Pruebas con Kraken
+
 #### Video evidencia :  [Link al video](https://web.microsoftstream.com/video/35a493a9-18e2-4d75-b02e-2f6046c49207 "Evidencia funcionalidad 2") 
 
 ##### Reporte Escenario 1 - Feature Staff
