@@ -19,3 +19,5 @@
 | Post| Funcional | Positivo |Publicamos un post con éxito.|
 | Post| Funcional | Positivo |Eliminamos un post con éxito.|
 | Pages| Funcional | Positivo |Como owner/staff ingreso a Pages para crear una nueva página.|
+| Pages| Funcional | Positivo |Como owner/staff ingreso a Pages , edito una pagina existente y se actualiza la pagina.|
+| Pages| Funcional | Positivo |Como owner/staff ingreso a Pages , cambio la hora de publicacion de la pagina.|
