@@ -3,7 +3,7 @@
 ***
 ##  Pruebas con Cypress
 
-#### Video evidencia :  [https://web.microsoftstream.com/video/87cceb72-0b4a-4a9c-9df4-d56effb5cc28]( "Evidencia funcionalidad pages con cypres") 
+#### Video evidencia :  [Link al video](https://web.microsoftstream.com/video/87cceb72-0b4a-4a9c-9df4-d56effb5cc28 "Evidencia funcionalidad pages con cypres") 
 
 ***
 ## Pruebas con Kraken
